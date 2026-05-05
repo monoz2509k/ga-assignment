@@ -111,7 +111,7 @@ The FP implementation models GA as transformations over immutable tuples and pur
 
 This design emphasizes purity, explicit data flow, and function composition, making behavior easy to test in isolation.
 
-## Reflection (<=500 words)
+## Reflection 
 
 Both paradigms solve the same optimization tasks with equivalent GA parameters, but they shape code organization differently. In the OOP version, behavior is grouped around stateful entities (`Chromosome`, `Population`, `GeneticAlgorithm`) and strategy classes. This makes it straightforward to reason about responsibilities and swap operators through dependency injection. It also maps naturally to textbook GA concepts: a population object that can evaluate itself, produce elites, and expose the best individual. For extensibility in larger projects, this structure is convenient because new operators can be added as classes implementing shared interfaces.
 
