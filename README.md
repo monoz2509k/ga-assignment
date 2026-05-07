@@ -2,8 +2,8 @@
 
 ## Student Information
 
-- Name: `<Your Full Name>`
-- Student ID: `<Your Student ID>`
+- Name: `Lê Đức Nguyên Khoa`
+- Student ID: `2411603`
 
 ## Deliverable Structure
 
